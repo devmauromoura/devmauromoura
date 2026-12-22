@@ -1,46 +1,130 @@
-# Mauro P. Moura
-Senior Mobile Developer
+<p align="center"><img src="./assets/header.svg" width="100%" alt="Mauro Moura, Senior Full-Stack &amp; Mobile Developer"></p>
 
-🌍 Localização: Sinop, MT
+<p align="center">
+<a href="https://www.linkedin.com/in/devmauromoura/"><img src="./assets/linkedin.svg" height="44" alt="Fale comigo no LinkedIn"></a>
+<a href="mailto:devmauromoura@gmail.com"><img src="./assets/email.svg" height="44" alt="Envie um email"></a>
+</p>
 
-📧 [Email](mailto:devmauromoura@gmail.com) | 💼 [LinkedIn](https://www.linkedin.com/in/devmauromoura/)
+<p align="center">Sinop, MT, Brasil · Trabalho remoto</p>
 
-Sou um entusiasta de desenvolvimento que busca sempre evoluir e contribuir para a área de tecnologia. Minha jornada é marcada pela busca constante de conhecimento, aprimoramento de habilidades e colaboração em projetos.
+## Olá, eu sou o Mauro
 
-## Habilidades
+Transformo ideias em **produtos mobile e web prontos para uso**. Tenho mais de 7 anos de experiência no ciclo completo: protótipo, arquitetura, desenvolvimento, publicação nas lojas e evolução do produto.
 
-- 💻 ReactJS | React Native | Typescript | Laravel | PHP | Ionic Cordova
-- 🛠️ Google Play | App Store | Figma
+Já atuei em **fintech, saúde, telecom e gestão de ativos**.
 
-## Projetos Destacados
+## Como posso ajudar
 
-Alguns dos projetos que trabalhei incluem:
+<p align="center">
+<img src="./assets/criar-app.svg" width="412" alt="Criar seu aplicativo: Android e iOS, do protótipo à publicação na Google Play e na App Store.">
+<img src="./assets/construir-plataforma.svg" width="412" alt="Construir sua plataforma: Sistema web, API, banco de dados e cloud, prontos para crescer com o negócio.">
+<img src="./assets/conectar-sistemas.svg" width="412" alt="Conectar sistemas: Serviços financeiros, login corporativo, certificado digital, cartão e impressora.">
+<img src="./assets/evoluir-produto.svg" width="412" alt="Evoluir o que você já tem: Manutenção, novas funcionalidades e publicação de novas versões nas lojas.">
+</p>
 
-_**Importante:** Por restrições contratuais na prestação dos serviços, o nome, imagem e link dos projetos não serão informados_.
+## Experiência
 
-- **TS. Central**: APP desenvolvido em React Native para facilitar acesso do cliente final á informações sobre o produto adquirido, faturas, chamados e informações úteis de contato.
-- **TS. Técnico**: App desenvolvido em React Native destinado a uso de técnicos externos, incluindo acompanhamento de rotas, gerenciamento de arquivos, offline first e diversas integrações direcionadas a área de telecom.
-- **TS. Meu T.**:  APP desenvolvido em React Native para facilitar acesso do cliente primário para gestão de seus produtos, visualização de manuais e vídeo aulas.
-- **TS. I**:  APP desenvolvido em React Native para uso em totem de atendimento, integrado nativamente com impressoras termais e PINPADs para pagamento com cartão.
-- **TU. TS**: APP desenvolvido em React Native para gestão de chips de telefonia, vendas, relatórios e gráficos para área comercial em campo.
-- **TU. PF**: App desenvolvido em React Native para avaliação de smartphones para trocas, o mesmo é composto por diversos testes de hardwares, sendo teste de pixels, touch, microfone, auto falantes e etc. Também com integrações nativas para alguns recursos como por exemplo, sensores.
-- **AD. PE**: App desenvolvido em React Native para monitoramento de eventos reincidentes por áreas de afetação usando o Google Maps.
-- **AD. PM**: App desenvolvido em React Native manipulação de ordens de serviço, incluindo offline first e sincronização de arquivos.
-- **AD. ST**: App desenvolvido em React Native para realizar monitoramento de ativos, inclui integração nativa para funcionamento de câmera em todos os planos.
-- **AD. WS**: App desenvolvido em React JS para intepretação de mapas elaborados em SVG, com modificação de cor e seleção de itens.
+### Gestão de ativos e IoT
+**Senior Mobile Developer**
 
-**Em 80% dos projetos** fui responsável pelo processo de deploy nas lojas, sendo distribuições públicas e privadas. Incluíndo também distribuições não oficiais, mas privadas em cloud, como por exemplo, a AWS.
+- Desenvolvo de ponta a ponta apps em React Native e plataformas web em React.
+- Criei soluções de **monitoramento de ativos e alarmes** com módulos nativos.
+- Respondo pelas **contas Google Play e App Store** e participo das decisões técnicas de mobile.
 
-## Estatísticas do GitHub
-_Os dados listados nesse card não correspondem aos projetos executados, todos os listados anteriormente estão em repositórios privados no Github e Bitbucket._
+<sub>React Native · React · Ionic · Azure · Entra ID · Android e iOS nativos</sub>
 
-![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=devmauromoura&show_icons=true&theme=dark)
+### Fintech
+**Senior Full-Stack & Mobile Developer**
 
-## Contato
+- Desenvolvi uma **plataforma financeira white label** usada por vários clientes, do front-end ao back-end.
+- Integrei provedores de **Banking-as-a-Service (BaaS)** conforme os requisitos de cada cliente.
+- Atuei no sistema web de uma instituição financeira dos EUA e na manutenção dos apps.
 
-📧 [Email](mailto:devmauromoura@gmail.com) 
-💼 [LinkedIn](https://www.linkedin.com/in/devmauromoura/)
+<sub>React · Angular · Flutter · Node.js · Google Cloud · AWS · Sentry</sub>
 
-Fique à vontade para entrar em contato comigo para discutir oportunidades de colaboração, projetos ou apenas para uma conversa técnica interessante!
+### Saúde
+**Full-Stack & Mobile Developer**
 
-Obrigado por visitar meu perfil do GitHub!
+- Desenvolvi, do zero e em equipe, uma **plataforma web e mobile** para profissionais de saúde.
+- Desenvolvi o app desktop para **assinatura digital de documentos** com certificado.
+- Conduzi o deploy, os pipelines de CI/CD e a publicação nas lojas.
+
+<sub>React · React Native · NestJS · PostgreSQL · Electron · Google Cloud</sub>
+
+### Telefonia
+**Senior Mobile Developer**
+
+- Desenvolvi apps para grandes **operadoras de telefonia**.
+- Criei do zero um app de **diagnóstico completo de hardware** de smartphones.
+
+<sub>React Native · CI/CD · AWS</sub>
+
+### Provedores de internet
+**Senior Mobile Developer**
+
+- Desenvolvi **apps white label** para diferentes provedores, do protótipo à publicação.
+- Construí **totens de autoatendimento** com impressora térmica e máquina de cartão.
+
+<sub>React Native · TypeScript · PHP · PostgreSQL</sub>
+
+## Competências
+
+**Mobile**<br>
+<img src="./assets/skills/react-native.svg" height="31" alt="React Native">
+<img src="./assets/skills/expo.svg" height="31" alt="Expo">
+<img src="./assets/skills/flutter.svg" height="31" alt="Flutter">
+<img src="./assets/skills/ionic.svg" height="31" alt="Ionic">
+<img src="./assets/skills/modulos-nativos-android-e-ios.svg" height="31" alt="Módulos nativos Android e iOS">
+
+**Web**<br>
+<img src="./assets/skills/react.svg" height="31" alt="React">
+<img src="./assets/skills/angular.svg" height="31" alt="Angular">
+<img src="./assets/skills/typescript.svg" height="31" alt="TypeScript">
+<img src="./assets/skills/javascript.svg" height="31" alt="JavaScript">
+<img src="./assets/skills/redux.svg" height="31" alt="Redux">
+<img src="./assets/skills/styled-components.svg" height="31" alt="Styled Components">
+
+**Back-end**<br>
+<img src="./assets/skills/node-js.svg" height="31" alt="Node.js">
+<img src="./assets/skills/nestjs.svg" height="31" alt="NestJS">
+<img src="./assets/skills/php.svg" height="31" alt="PHP">
+<img src="./assets/skills/laravel.svg" height="31" alt="Laravel">
+<img src="./assets/skills/postgresql.svg" height="31" alt="PostgreSQL">
+<img src="./assets/skills/apis-rest.svg" height="31" alt="APIs REST">
+
+**Cloud e DevOps**<br>
+<img src="./assets/skills/google-cloud.svg" height="31" alt="Google Cloud">
+<img src="./assets/skills/firebase.svg" height="31" alt="Firebase">
+<img src="./assets/skills/aws.svg" height="31" alt="AWS">
+<img src="./assets/skills/azure-entra-id.svg" height="31" alt="Azure (Entra ID)">
+<img src="./assets/skills/ci-cd.svg" height="31" alt="CI/CD">
+<img src="./assets/skills/git.svg" height="31" alt="Git">
+
+**Qualidade**<br>
+<img src="./assets/skills/jest.svg" height="31" alt="Jest">
+<img src="./assets/skills/testing-library.svg" height="31" alt="Testing Library">
+<img src="./assets/skills/sentry.svg" height="31" alt="Sentry">
+<img src="./assets/skills/crashlytics.svg" height="31" alt="Crashlytics">
+
+**Desktop e hardware**<br>
+<img src="./assets/skills/electron.svg" height="31" alt="Electron">
+<img src="./assets/skills/certificados-digitais.svg" height="31" alt="Certificados digitais">
+<img src="./assets/skills/impressoras-termicas.svg" height="31" alt="Impressoras térmicas">
+<img src="./assets/skills/maquinas-de-cartao.svg" height="31" alt="Máquinas de cartão">
+
+**IA no dia a dia**<br>
+<img src="./assets/skills/claude.svg" height="31" alt="Claude">
+<img src="./assets/skills/chatgpt.svg" height="31" alt="ChatGPT">
+<img src="./assets/skills/github-copilot.svg" height="31" alt="GitHub Copilot">
+<img src="./assets/skills/cursor.svg" height="31" alt="Cursor">
+
+**Lojas e design**<br>
+<img src="./assets/skills/google-play.svg" height="31" alt="Google Play">
+<img src="./assets/skills/app-store.svg" height="31" alt="App Store">
+<img src="./assets/skills/figma.svg" height="31" alt="Figma">
+
+## Formação
+
+**Tecnólogo em Análise e Desenvolvimento de Sistemas** · [UNIFASIPE](https://www.fasipe.com.br/)
+
+<p align="center"><a href="https://www.linkedin.com/in/devmauromoura/">LinkedIn</a> · <a href="mailto:devmauromoura@gmail.com">devmauromoura@gmail.com</a></p>
